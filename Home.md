@@ -1,1 +1,1 @@
-Welcome to the amarlon wiki!
+Welcome to the Amarlon wiki!
