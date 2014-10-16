@@ -5,7 +5,7 @@ In short, Actor is an object on map. It could be an item, furniture, monster or 
 Actor is composed of basic data like name, coordiantes, color, or character on map and ActorFeatures. Those data are not stored in Actor class, but in ActorDB, which i will describe later. 
 
 <p align="center">
-<a href="http://lonski.pl/dl/actor_structure.png"><img src="http://lonski.pl/dl/actor_structure.png" width="500"></a>
+<a href="http://lonski.pl/dl/actor_structure.png" target="_blank"><img src="http://lonski.pl/dl/actor_structure.png" width="500"></a>
 </p>
 
 ## Actor Features
@@ -18,3 +18,8 @@ Actor behaviour and purpose is described by Actor Features.
 * _Fighter_ - it is "something that fights, can attack and can be killed". It implements methods like attack(), takeDamage(), die(). It also storres D&D "character sheet". NPCs and MOBs are Fighters.
 
 * _Ai_ - it is "something that updates". Every turn Actors that contains some Ai are updated, so some action can be performed.
+
+## Actor DB
+
+This object parses xml file and storres information about actors. Actor class accesses ActorDB on data get calls. It provides plain data and actor features for particural ActorType.
+
