@@ -17,4 +17,4 @@ Actor behaviour and purpose is described by Actor Features.
 
 * Fighter - it is "something that fights, can attack and can be killed". It implements methods like attack(), takeDamage(), die(). It also storres D&D "character sheet". NPCs and MOBs are Fighters.
 
-*Ai - it is "something that updates". Every turn Actors that contains some Ai are updated, so some action can be performed.
+* Ai - it is "something that updates". Every turn Actors that contains some Ai are updated, so some action can be performed.
