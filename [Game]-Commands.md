@@ -32,3 +32,7 @@ _Result:_ displays player's inventory<br/>
 **Fullscreen**<br>
 _Key:_ F12<br/>
 _Results:_ switches between fullscreen mode and window mode<br/>
+
+**Select all**
+_Key:_ Space
+_Usage:_ Usable when window for item selection appears
