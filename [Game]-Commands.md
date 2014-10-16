@@ -20,19 +20,19 @@ _Key:_ ','<br/>
 _Possible targets:_ pickable actor<br/>
 _Usage:_ hit command key while standing on actor/s<br/>
 
-**Drop**<br>
+**Drop**<br/>
 _Key:_ 'd'<br/>
 _Possible targets:_ an inventory item<br/>
 _Usage:_ after hitting command key an inventory window will popup<br/>
 
-**Inventory**<br>
+**Inventory**<br/>
 _Key:_ 'i'<br/>
 _Result:_ displays player's inventory<br/>
 
-**Fullscreen**<br>
+**Fullscreen**<br/>
 _Key:_ F12<br/>
 _Results:_ switches between fullscreen mode and window mode<br/>
 
-**Select all**
-_Key:_ Space
-_Usage:_ Usable when window for item selection appears
+**Select all**<br/>
+_Key:_ Space<br/>
+_Usage:_ Usable when window for item selection appears<br/>
