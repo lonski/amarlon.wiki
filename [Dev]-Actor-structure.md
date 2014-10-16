@@ -11,10 +11,10 @@ Actor is composed of basic data like name, coordiantes, color, or character on m
 ## Actor Features
 Actor behaviour and purpose is described by Actor Features. 
 
-* Pickable - it is "something that can be picked". It contains methods that allow to pick, drop and use the actor. Examples: a potion, a scroll, a corpse.
+* _Pickable_ - it is "something that can be picked". It contains methods that allow to pick, drop and use the actor. Examples: a potion, a scroll, a corpse.
 
-* Container - it is "something that can contain other actors". It can store other "pickable" actors. A "pickable" actor can be mixed with "container", creating for example a sack or bag. On the other hand, a chest or a wardrobe is not "pickable" but can be "container".
+* _Container_ - it is "something that can contain other actors". It can store other "pickable" actors. A "pickable" actor can be mixed with "container", creating for example a sack or bag. On the other hand, a chest or a wardrobe is not "pickable" but can be "container".
 
-* Fighter - it is "something that fights, can attack and can be killed". It implements methods like attack(), takeDamage(), die(). It also storres D&D "character sheet". NPCs and MOBs are Fighters.
+* _Fighter_ - it is "something that fights, can attack and can be killed". It implements methods like attack(), takeDamage(), die(). It also storres D&D "character sheet". NPCs and MOBs are Fighters.
 
-* Ai - it is "something that updates". Every turn Actors that contains some Ai are updated, so some action can be performed.
+* _Ai_ - it is "something that updates". Every turn Actors that contains some Ai are updated, so some action can be performed.
