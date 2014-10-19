@@ -19,6 +19,8 @@ Actor behaviour and purpose is described by Actor Features.
 
 * _Ai_ - it is "something that updates". Every turn Actors that contains some Ai are updated, so some action can be performed.
 
+* _Openable_ - it is "something that can be opened or closed". For example doors or a chest. After opening closed doors morphs into an openned doors, and chest displays content.
+
 ## Actor DB
 
 This object parses xml file and storres information about actors. Actor class accesses ActorDB on data get calls. It provides plain data and actor features for particural ActorType.
