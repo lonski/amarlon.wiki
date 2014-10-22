@@ -3,6 +3,10 @@
 **Move**<br/>
 _Key:_ Keypad numbers 1-9 or arrows<br/>
 
+**Use**<br/>
+_Key:_ 'u'<br/>
+_Result:_ Opens inventory window to choose item to use.<br/>
+
 **Open**<br/>
 _Key:_ 'o'<br/>
 _Possible targets:_ Doors, openable actors with inventory<br/>
