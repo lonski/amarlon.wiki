@@ -21,7 +21,11 @@ Actor behaviour and purpose is described by Actor Features.
 
 * _Openable_ - it is "something that can be opened or closed". For example doors or a chest. After opening closed doors morphs into an openned doors, and chest displays content.
 
+**Things to remember of, when implementing new Actor Feature**
+* extend ActorParser, ActorParser::parseContainer
+* extend Container::Create
+* extend Actor::clone
+
 ## Actor DB
 
 This object parses xml file and storres information about actors. Actor class accesses ActorDB on data get calls. It provides plain data and actor features for particural ActorType.
-
