@@ -26,6 +26,7 @@ Actor behaviour and purpose is described by Actor Features.
 * extend Container::Create
 * extend Actor, Actor::isEqual, Actor::clone
 * extend MapGateway::overwriteActorFeatures
+* extend ActorDB::get<new feature>, ActorDB::loadActors
 
 ## Actor DB
 
