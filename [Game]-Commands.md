@@ -24,11 +24,6 @@ _Key:_ ','<br/>
 _Possible targets:_ pickable actor<br/>
 _Usage:_ hit command key while standing on actor/s<br/>
 
-**Drop**<br/>
-_Key:_ 'd'<br/>
-_Possible targets:_ an inventory item<br/>
-_Usage:_ after hitting command key an inventory window will popup<br/>
-
 **Inventory**<br/>
 _Key:_ 'i'<br/>
 _Result:_ displays player's inventory<br/>
