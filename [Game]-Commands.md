@@ -32,6 +32,7 @@ _Result:_ displays player's inventory<br/>
 _Key:_ F12<br/>
 _Results:_ switches between fullscreen mode and window mode<br/>
 
-**Select all**<br/>
-_Key:_ Space<br/>
-_Usage:_ Usable when window for item selection appears<br/>
+**Put into**<br/>
+_Key:_ 'p'<br/>
+_Possible targets:_ actor with container<br/>
+_Usage:_ After activating command select tile with container. Then select items from list to put into container.
