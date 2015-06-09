@@ -2,7 +2,7 @@ Map defines a single screen in game. At the momment only predefined maps are ava
 
 ## Class diagram
 <p align="center">
-<a href="http://lonski.pl/dl/map_structure.png" target="_blank"><img src="http://lonski.pl/dl/map_structure.png" width="500"></a></p>
+<a href="http://lonski.pl/img/amarlon/map_structure.png" target="_blank"><img src="http://lonski.pl/img/amarlon/map_structure.png" width="500"></a></p>
 
 ## TCODMap
 This map is used for calculating field of view and path finding algorithms. TCODMap is configured by setProperties method. This methos defines if a tile is walkable or transparent. It is done when tiles are loaded.
