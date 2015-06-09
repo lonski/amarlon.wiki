@@ -3,8 +3,8 @@ Command executor contains all command object. When an key press event appears, C
 
 ## Diagram class
 <p align="center">
-<a href="http://lonski.pl/dl/command_structure.png" target="_blank">
-<img src="http://lonski.pl/dl/command_structure.png" width="500"></a>
+<a href="http://lonski.pl/img/amarlon/command_structure.png" target="_blank">
+<img src="http://lonski.pl/img/amarlon/command_structure.png" width="500"></a>
 </p>
 
 ## Creating new command
