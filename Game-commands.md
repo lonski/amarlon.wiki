@@ -36,3 +36,8 @@ _Results:_ switches between fullscreen mode and window mode<br/>
 _Key:_ 'p'<br/>
 _Possible targets:_ actor with container<br/>
 _Usage:_ After activating command select tile with container. Then select items from list to put into container.
+
+**Cast**<br/>
+_Key:_ 'C'<br/>
+_Possible targets:_ actor or tile (coords)<br/>
+_Usage:_ After activating command select spell from the list and then choose target.
