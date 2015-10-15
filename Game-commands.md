@@ -25,7 +25,7 @@ _Possible targets:_ pickable actor<br/>
 _Usage:_ hit command key while standing on actor/s<br/>
 
 **Inventory**<br/>
-_Key:_ 'i'<br/>
+_Key:_ 'I'<br/>
 _Result:_ displays player's inventory<br/>
 
 **Fullscreen**<br/>
