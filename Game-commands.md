@@ -53,3 +53,8 @@ _Usage:_ Shows window to manage player's spellbook.
 _Key:_ 'ESC'<br/>
 _Possible targets:_ self<br/>
 _Usage:_ Shows game menu.
+
+**Shot**<br/>
+_Key:_ 't'<br/>
+_Possible targets:_ Alive characters. Tab to switch between possible targets.<br/>
+_Usage:_ Shots an enemy.
